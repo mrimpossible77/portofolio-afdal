@@ -80,7 +80,7 @@ export default function PortfolioWebsite() {
 
                 <img
 
-                  src="/profile.jpg"
+                  src="/MochAfdal.jpg"
 
                   alt="Moch Afdal Dzikri Maulana"
 
