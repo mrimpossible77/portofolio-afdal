@@ -23,7 +23,7 @@ export default function PortfolioWebsite() {
             </div>
 
             <p className="text-blue-400 font-semibold mb-3">
-              Junior IT Network / IT Support
+              IT Support/IT Helpdesk, Network & Data Analsyt
             </p>
 
             <h1 className="text-5xl font-bold leading-tight mb-6">
@@ -31,9 +31,12 @@ export default function PortfolioWebsite() {
             </h1>
 
             <p className="text-gray-300 text-lg leading-relaxed mb-6">
-              Fresh graduate Teknik Informatika dengan fokus pada jaringan komputer dan IT support.
-              Memiliki pengalaman dalam konfigurasi dan troubleshooting jaringan menggunakan MikroTik,
-              monitoring jaringan, serta analisis data menggunakan Microsoft Excel, SQL, dan Power BI.
+              Fresh Graduate S1 Teknik Informatika dengan minat di bidang IT Support dan Data Analyst,
+              Memiliki pemahaman dalam instalasi dan troubleshooting perangkat keras maupun perangkat lunak, 
+              administrasi jaringan dasar, serta pengelolaan sistem berbasis Windows Server dan Active Directory.
+              Menguasai pengolahan dan analisis data menggunakan Microsoft Excel dan SQL untuk mendukung pengambilan keputusan. 
+              Memiliki kemampuan public speaking, negosiasi, komunikasi yang baik, berpikir analitis, cepat mempelajari hal baru, 
+              mudah beradaptasi, serta mampu bekerja secara mandiri maupun dalam tim untuk memberikan solusi yang efektif.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -79,7 +82,7 @@ export default function PortfolioWebsite() {
 
               <div>
                 <p className="text-gray-500 text-sm">Fokus Bidang</p>
-                <p>IT Support, Network, Troubleshooting</p>
+                <p>IT Support/IT Helpdesk, Network & Data Analsyt</p>
               </div>
             </div>
           </motion.div>
@@ -103,11 +106,11 @@ export default function PortfolioWebsite() {
               },
               {
                 title: "Tools",
-                items: ["Cisco Packet Tracer", "Microsoft Excel"],
+                items: ["Microsoft Office", "Microsoft Excel", "Google Colab", "SpreadSheet"],
               },
               {
                 title: "Data",
-                items: ["SQL", "Power BI", "Data Analysis"],
+                items: ["SQL", "Python", "Excel","Spreadsheet"],
               },
             ].map((skill, index) => (
               <motion.div
@@ -142,14 +145,18 @@ export default function PortfolioWebsite() {
             className="bg-gray-900 border border-gray-800 rounded-3xl p-8 hover:border-blue-400 transition"
           >
             <h3 className="text-2xl font-bold mb-4 text-blue-400">
-              Network Traffic Analysis & Monitoring
+              Implementation of Role-Based Access Control (RBAC) Using Active Directory Domain Services
             </h3>
 
             <div className="space-y-3 text-gray-300 leading-relaxed">
-              <p>• Konfigurasi jaringan menggunakan MikroTik (NAT, DHCP, Firewall)</p>
-              <p>• Mendesain topologi jaringan menggunakan Cisco Packet Tracer</p>
-              <p>• Monitoring traffic untuk identifikasi penggunaan bandwidth</p>
-              <p>• Troubleshooting jaringan untuk meningkatkan stabilitas koneksi</p>
+              <p>• Merancang dan mengimplementasikan sistem Role Based Access Control (RBAC) menggunakan
+                   Active Directory Domain Services pada Windows Server</p>
+              <p>• Mengelola user account, organizational unit (OU), dan group policy berdasarkan peran pengguna</p>
+              <p>• Mengatur hak akses pengguna sesuai kebutuhan operasional sekolah untuk meningkatkan
+                   keamanan dan efisiensi pengelolaan sistem</p>
+              <p>• Melakukan konfigurasi domain controller dan pengujian autentikasi pengguna pada lingkungan
+                   Active Directory</p>
+              <p>• Melakukan dokumentasi sistem dan pengujian keamanan akses penggunay</p>
             </div>
           </motion.div>
 
@@ -163,10 +170,12 @@ export default function PortfolioWebsite() {
             </h3>
 
             <div className="space-y-3 text-gray-300 leading-relaxed">
-              <p>• Mengolah dataset 10.000+ baris menggunakan Excel dan SQL</p>
-              <p>• Query data untuk validasi dan eksplorasi informasi</p>
-              <p>• Membuat dashboard interaktif menggunakan Power BI</p>
-              <p>• Analisis tren penjualan dan profit produk</p>
+              <p>• Melakukan data cleaning dan validasi dataset penjualan menggunakan Microsoft Excel dan SQL</p>
+              <p>• Mengidentifikasi data duplikat, missing values, dan inkonsistensi data untuk meningkatkan kualitas
+                   dataset</p>
+              <p>• Mendukung proses pengolahan data sebagai dasar pembuatan dashboard analisis penjualan</p>
+              <p>• Berkolaborasi dengan tim dalam proses analisis data dan visualisasi informasi bisnis</p>
+              <p>• Membantu penyusunan insight berdasarkan hasil pengolahan data</p>
             </div>
           </motion.div>
         </div>
